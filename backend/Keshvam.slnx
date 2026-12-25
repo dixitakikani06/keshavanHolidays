@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Keshvam.Api/Keshvam.Api.csproj" />
+    <Project Path="src/Keshvam.Application/Keshvam.Application.csproj" />
+    <Project Path="src/Keshvam.Domain/Keshvam.Domain.csproj" />
+    <Project Path="src/Keshvam.Infrastructure/Keshvam.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Keshvam.Tests/Keshvam.Tests.csproj" />
+  </Folder>
+</Solution>

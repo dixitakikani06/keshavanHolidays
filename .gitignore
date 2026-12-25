@@ -1,0 +1,12 @@
+node_modules/
+dist/
+bin/
+obj/
+.vs/
+publish/
+*.user
+# Private: sign-in keys and the first password
+backend/src/Keshvam.Api/App_Data/
+# Photos uploaded through the admin. Back these up with the database.
+backend/src/Keshvam.Api/uploads/*
+!backend/src/Keshvam.Api/uploads/seed/
